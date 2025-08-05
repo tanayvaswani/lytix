@@ -1,0 +1,8 @@
+services:
+  lytix-api:
+    image: lytix
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8000:80"
